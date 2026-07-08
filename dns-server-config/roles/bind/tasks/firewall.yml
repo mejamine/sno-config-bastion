@@ -1,8 +1,5 @@
 - name: Allow DNS service through the firewall permanently
-  ansible.posix.firewalld:
-    service: dns
-    permanent: true
-    state: enabled
+  ansible.builtin.command: firewall-cmd --permanent --add-service=dns
 
 - name: Reload firewalld to apply changes
   ansible.builtin.command: firewall-cmd --reload
