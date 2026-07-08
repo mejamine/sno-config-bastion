@@ -1,1 +1,1 @@
-wget -O discovery_image_sno.iso 'https://api.openshift.com/api/assisted-images/bytoken/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjE3NzYyNzc4NTEsInN1YiI6ImM3NGZiNjI3LTc1NjAtNDE1OS1hMDgwLTBiZmYxMWExMTkxMCJ9.2n4HWhOVNSwujchUkB1ouVb1ijoZOX2rbgOsv3A_ibI/4.21/x86_64/full.iso'
+wget -O discovery_image_sno1.iso 'https://api.openshift.com/api/assisted-images/bytoken/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjE3ODM1MTY1NjMsInN1YiI6IjgwMTlmYmRhLTk2ZTktNGZlNy1iOWQ5LTI4MGI5OGM2NDA3YyJ9.-9Lz220bXg5yw97GxXYLDPjIsSaYoBlzaP-Et9UgIUs/4.22/x86_64/full.iso'
