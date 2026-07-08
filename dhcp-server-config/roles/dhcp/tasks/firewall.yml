@@ -1,7 +1,6 @@
 - name: Allow DHCP service through the firewall
-  ansible.posix.firewalld:
-    service: dhcp
-    state: enabled
+  ansible.builtin.command: firewall-cmd --permanent --add-service=dhcp
+    
 
 - name: runtime
   ansible.builtin.command: firewall-cmd --runtime-to-permanent
