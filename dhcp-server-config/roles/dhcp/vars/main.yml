@@ -1,18 +1,18 @@
-domain: fedora.test
-dns_server_ip: 192.168.101.10
-subnet: 192.168.101.0 
+domain: smartek.ae
+dns_server_ip: 192.168.55.10
+subnet: 192.168.55.0 
 netmask: 255.255.255.0
-min_address: 192.168.101.30
-max_address: 192.168.101.253
-brodcast: 192.168.101.254
-gateway: 192.168.101.1
-filename: pxelinux.0
-cluster: sno
-server_hostname: server
+min_address: 192.168.55.30
+max_address: 192.168.55.253
+brodcast: 192.168.55.254
+gateway: 192.168.55.1
+cluster1: sno-1
+cluster2: sno-2
+server_1_hostname: server-1
+server_2_hostname: server-2
 
+server_1_ip: 192.168.55.11
+server_2_ip: 192.168.55.12
 
-server_ip: 192.168.101.11
-
-
-server_mac: "52:54:00:00:32:09"
-
+server_1_mac: "52:54:00:00:32:09"
+server_2_mac: "52:54:00:00:32:09"

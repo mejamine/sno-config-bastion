@@ -14,6 +14,8 @@ defaults
     timeout client          1m
     timeout server          1m
 
+##############################################
+# SNO-1
 #############################################
 #round robin balancing for OCP kuberntes API server
 #############################################
@@ -25,8 +27,7 @@ frontend sno_k8s_api
 backend sno_k8s_api_backend
     balance     {{balance}}
     mode {{mode}}
-    server  {{server_hostname}} {{server_ip}}:{{k8s_api_port}} check     
-
+    server  {{server_1_hostname}} {{server_1_ip}}:{{k8s_api_port}} check     
 
 ##############################################
 # round robin balancing for RHCOS Machine Config Server
@@ -39,7 +40,7 @@ frontend sno_machine_config
 backend sno_machine_config_backend
     balance     {{balance}}
     mode {{mode}}
-    server  {{server_hostname}} {{server_ip}}:{{machine_config_port}} check    
+    server  {{server_1_hostname}} {{server_1_ip}}:{{machine_config_port}} check    
 
 
 ##############################################
@@ -53,7 +54,7 @@ frontend sno_ingress_insecure
 backend sno_ingress_insecure_backend
     balance     {{balance}}
     mode {{mode}}
-    server  {{server_hostname}} {{server_ip}}:{{ingress_insecure_port}} check
+    server  {{server_1_hostname}} {{server_1_ip}}:{{ingress_insecure_port}} check
 
 
 
@@ -68,7 +69,63 @@ frontend sno_ingress_secure
 backend sno_ingress_secure_backend
     balance     {{balance}}
     mode {{mode}}
-    server  {{server_hostname}} {{server_ip}}:{{ingress_secure_port}} check
+    server  {{server_1_hostname}} {{server_1_ip}}:{{ingress_secure_port}} check
+
+##############################################
+# SNO-2
+#############################################
+#round robin balancing for OCP kuberntes API server
+#############################################
+
+frontend sno_k8s_api
+    bind *:{{k8s_api_port}}
+    mode {{mode}}
+    default_backend sno_k8s_api_backend
+backend sno_k8s_api_backend
+    balance     {{balance}}
+    mode {{mode}}
+    server  {{server_2_hostname}} {{server_2_ip}}:{{k8s_api_port}} check     
+##############################################
+# round robin balancing for RHCOS Machine Config Server
+#############################################
+
+frontend sno_machine_config
+    bind *:{{machine_config_port}}
+    mode {{mode}}
+    default_backend sno_machine_config_backend
+backend sno_machine_config_backend
+    balance     {{balance}}
+    mode {{mode}}
+    server  {{server_2_hostname}} {{server_2_ip}}:{{machine_config_port}} check    
+
+
+##############################################
+# round robin balancing for RHCOS Ingress Secure Port
+##############################################
+
+frontend sno_ingress_insecure
+    bind *:{{ingress_insecure_port}}
+    mode {{mode}}
+    default_backend sno_ingress_insecure_backend
+backend sno_ingress_insecure_backend
+    balance     {{balance}}
+    mode {{mode}}
+    server  {{server_2_hostname}} {{server_2_ip}}:{{ingress_insecure_port}} check
+
+
+
+#################################################
+# round robin balancing for RHCOS Ingress Secure Port
+###############################################
+
+frontend sno_ingress_secure
+    bind *:{{ingress_secure_port}}
+    mode {{mode}}
+    default_backend sno_ingress_secure_backend
+backend sno_ingress_secure_backend
+    balance     {{balance}}
+    mode {{mode}}
+    server  {{server_2_hostname}} {{server_2_ip}}:{{ingress_secure_port}} check
 
 
 #####################################################
@@ -81,5 +138,3 @@ listen stats
     stats uri /
     stats hide-version
     stats auth {{auth}}
-
-

@@ -11,7 +11,8 @@ subnet {{subnet}} netmask {{netmask}} {
     option domain-search "{{domain}}";
     filename "{{filename}}";
     next-server {{dns_server_ip}};
-    host {{server_hostname}}.{{cluster}}.{{domain}} { hardware ethernet {{server_mac}}; fixed-address {{server_ip}}; option host-name "{{server_hostname}}"; }
+    host {{server_1_hostname}}.{{cluster1}}.{{domain}} { hardware ethernet {{server_1_mac}}; fixed-address {{server_1_ip}}; option host-name "{{server_1_hostname}}"; }
+    host {{server_2_hostname}}.{{cluster2}}.{{domain}} { hardware ethernet {{server_2_mac}}; fixed-address {{server_2_ip}}; option host-name "{{server_1_hostname}}"; }
     
 
 }

@@ -1,19 +1,27 @@
-dns_server_ip: 192.168.101.10
-server_ip: 192.168.101.11
+dns_server_ip: 192.168.55.10
+server_1_ip: 192.168.55.11
+server_2_ip: 192.168.55.12
 
-dns_hostname: dns.sno
+dns_hostname: dns
 admin_hostname: root
-api_hostname: api.sno
-api_int_hostname: api-int.sno
-wildcard: apps.sno
-server_hostname: server
 
-server_dig: 10
-server_sno_dig: 11
+api_1_hostname: api.sno-1
+api_int_1_hostname: api-int.sno-1
+wildcard_1: apps.sno-1
+server_1_hostname: server-1
 
-domain: fedora.test
+api_2_hostname: api.sno-2
+api_int_2_hostname: api-int.sno-2
+wildcard_2: apps.sno-2
+server_2_hostname: server-2
+
+server_sno_1_dig: 11
+
+server_sno_2_dig: 12
+
+domain: smartek.ae
 forward: forward.test
 reverse: reverse.test
-reverse_zone: 101.168.192.in-addr.arpa
+reverse_zone: 55.168.192.in-addr.arpa
 
 

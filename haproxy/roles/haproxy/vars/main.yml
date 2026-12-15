@@ -1,6 +1,8 @@
-server_hostname: server
+server_1_hostname: server-1
+server_2_hostname: server-2
 
-server_ip: 192.168.101.11
+server_1_ip: 192.168.101.11
+server_2_ip: 192.168.101.12
 
 k8s_api_port: 6443
 machine_config_port: 22623

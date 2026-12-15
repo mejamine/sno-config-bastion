@@ -9,8 +9,13 @@ $TTL 86400
 @ 	IN NS {{dns_hostname}}.{{domain}}.
 @	IN A  {{dns_server_ip}}
 {{dns_hostname}}   IN A    {{dns_server_ip}}
-{{api_hostname}}     IN A    {{dns_server_ip}}
-{{api_int_hostname}} IN A    {{dns_server_ip}}
-*.{{wildcard}}  IN A    {{dns_server_ip}}
-{{server_hostname}} IN A  {{server_ip}}
 
+{{api_1_hostname}}     IN A    {{server_1_ip}}
+{{api_int_1_hostname}} IN A    {{server_1_ip}}
+*.{{wildcard_1}}  IN A    {{server_1_ip}}
+{{server_1_hostname}} IN A  {{server_1_ip}}
+
+{{api_2_hostname}}     IN A    {{server_2_ip}}
+{{api_int_2_hostname}} IN A    {{server_2_ip}}
+*.{{wildcard_2}}  IN A    {{server_2_ip}}
+{{server_2_hostname}} IN A  {{server_2_ip}}
